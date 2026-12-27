@@ -1,4 +1,4 @@
-const NEWSWIRE_URL = "https://graph.rockstargames.com/graphql";
+const NEWSWIRE_URL = "https://graph.rockstargames.com/";
 
 async function checkNews() {
   const query = `
