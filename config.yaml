@@ -1,0 +1,21 @@
+
+# Leonida Newsroom Configuration
+
+enableDiscord: true
+enableRSS: true
+mergeFeeds: true
+
+# Discord Configuration
+webhookUrl: "YOUR_WEBHOOK_URL_HERE"
+
+# Bot Profile
+discordProfileName: "Leonida Newsroom"
+dateFormat: "DD/MM/YYYY"
+
+# Article Settings
+checkLimit: 5
+refreshInterval: 120
+
+# GTA VI News Only
+genres:
+  - grand_theft_auto_vi
